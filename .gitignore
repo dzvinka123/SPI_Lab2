@@ -1,0 +1,17 @@
+# STM32CubeIDE files
+*.launch
+*.cproject
+*.project
+*.mxproject
+*.bin
+*.elf
+*.map
+*.o
+*.dep
+*.d
+*.axf
+*.srec
+*.log
+Debug/
+Release/
+
